@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gold Earth — Hero & Background Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/hero.css">
+</head>
+<body>
+  <!-- Site background (decorative, animated) -->
+  <div id="siteBackground" aria-hidden="true">
+    <!-- decorative SVGs are loaded inline for performance and easy color customization -->
+    <!-- Instances will be cloned/positioned by CSS/JS -->
+    <svg id="decoTemplate" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" style="display:none">
+      <g fill="none" stroke="#c8992e" stroke-width="1.2" opacity="0.12" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M200 60 C230 60 260 80 280 110 C300 140 310 180 300 210 C290 240 260 270 230 290 C200 310 160 320 130 300 C100 280 80 240 90 200 C100 160 150 120 200 100" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <!-- Replace /assets/hero-flowers.jpg with your original full-resolution flower image -->
+    <img id="heroImage" src="/assets/hero-flowers.jpg" alt="Field of purple flowers at sunset" crossorigin="anonymous" />
+    <div class="hero-overlay">
+      <h1 class="hero-title">Welcome to the Gold Earth.</h1>
+    </div>
+  </section>
+
+  <!-- Example product section (will be revealed as you scroll) -->
+  <main id="mainContent">
+    <section class="spacer" style="height:120vh"></section>
+
+    <section id="products" class="products">
+      <div class="product-card">
+        <img src="/assets/product_2k.png" alt="Golden Body Essence" />
+        <h2>Golden Body Essence</h2>
+        <p>100ml · The Full-Body Ritual</p>
+      </div>
+      <div class="product-card">
+        <img src="/assets/product_2k_2.png" alt="Phoenix Radiance" />
+        <h2>Phoenix Radiance Day Oil</h2>
+        <p>60ml · The Morning Ritual</p>
+      </div>
+    </section>
+
+    <section class="spacer" style="height:80vh"></section>
+  </main>
+
+  <script src="/js/hero.js"></script>
+  <script src="/js/background.js"></script>
+  <script src="/js/reveal.js"></script>
+</body>
+</html>
